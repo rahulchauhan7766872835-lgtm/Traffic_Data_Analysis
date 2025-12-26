@@ -1,0 +1,13 @@
+Date,Time,Day,Weather,Temperature,Humidity,Wind_Speed,Vehicle_Count,Traffic_Density
+2024-01-01,08:00,Monday,Clear,28,65,5,120,High
+2024-01-01,10:00,Monday,Clear,30,60,6,80,Medium
+2024-01-01,12:00,Monday,Sunny,33,55,7,60,Low
+2024-01-02,08:00,Tuesday,Rainy,26,75,4,140,High
+2024-01-02,18:00,Tuesday,Cloudy,29,68,5,110,High
+2024-01-03,09:00,Wednesday,Fog,24,80,3,130,High
+2024-01-03,14:00,Wednesday,Sunny,35,50,8,55,Low
+2024-01-04,08:00,Thursday,Rainy,27,78,4,125,High
+2024-01-04,11:00,Thursday,Clear,31,62,6,75,Medium
+2024-01-05,17:00,Friday,Cloudy,30,70,5,100,Medium
+2024-01-06,09:00,Saturday,Sunny,34,52,7,65,Low
+2024-01-07,19:00,Sunday,Clear,29,60,4,90,Medium
